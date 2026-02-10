@@ -2,7 +2,7 @@
 
 This project is designed to be run on Google Colab.
 
-- Open optimizer.ipynb in Colab
+- Open code.ipynb in Colab
 - Run all cells from top to bottom
 - No local installation required
 
